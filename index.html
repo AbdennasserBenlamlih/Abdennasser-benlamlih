@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Abdennasser Benlamlih</title>
+
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand-yellow': '#c79b00',
+            'brand-black': '#0b0b0b',
+            'panel': '#111111'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'Helvetica', 'Arial']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* print friendly */
+    @media print {
+      body { -webkit-print-color-adjust: exact; }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-brand-black text-gray-100 antialiased">
+  <main class="max-w-5xl mx-auto p-6 lg:p-10">
+    <!-- ===== HEADER (Responsive) ===== -->
+    <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+      <!-- Profile -->
+      <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left w-full md:w-auto">
+        <div class="w-20 h-20 rounded-full bg-gradient-to-br from-brand-yellow/30 to-transparent flex items-center justify-center">
+          <span class="text-xl font-bold text-brand-yellow">AB</span>
+        </div>
+        <div>
+          <h1 id="name" class="text-2xl font-extrabold text-brand-yellow">Abdennasser Benlamlih</h1>
+          <p id="title" class="text-sm text-gray-300">Full Stack Developer · Python · PHP · Laravel </p>
+        </div>
+      </div>
+
+      <!-- Buttons responsive -->
+      <div class="flex flex-col sm:flex-row gap-2 w-full md:w-auto">
+        <button id="langBtn"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2 bg-brand-yellow text-black font-semibold rounded-lg shadow">
+          🇬🇧 English
+        </button>
+        <a id="downloadPdf"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2 border border-brand-yellow text-brand-yellow rounded-lg hover:bg-brand-yellow/10"
+          href="CV_Abdennasser_Benlamlih_ReDesign.pdf" target="_blank" rel="noopener">
+          ⬇️ Download PDF
+        </a>
+      </div>
+    </header>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- LEFT column -->
+      <aside class="lg:col-span-1 space-y-6">
+        <div class="bg-panel rounded-2xl p-6 border-2 border-brand-yellow/30 shadow-lg">
+          <h2 class="text-brand-yellow font-semibold mb-3" data-i18n="contact_heading">Contact</h2>
+          <ul class="space-y-3 text-sm text-gray-300">
+            <li class="flex items-center gap-3">
+              <!-- icon -->
+              <svg class="w-5 h-5 text-brand-yellow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 8h2a2 2 0 012 2v8a2 2 0 01-2 2h-2M7 8H5a2 2 0 00-2 2v8a2 2 0 002 2h2m10-14V6a3 3 0 00-3-3H10a3 3 0 00-3 3v2"></path></svg>
+              <span id="city">El Jadida, Morocco</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-brand-yellow" fill="currentColor" viewBox="0 0 24 24"><path d="M2 4a2 2 0 012-2h3.5a1 1 0 01.8.4L12 7l3.7-4.6a1 1 0 01.8-.4H20a2 2 0 012 2v14a2 2 0 01-2 2H4a2 2 0 01-2-2V4z"/></svg>
+              <span id="phone">+212 702 911 615</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-brand-yellow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></path></svg>
+              <span id="email">abdnassereabdnassere@gmail.com</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-brand-yellow" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12S5.73 23.5 12 23.5 23.5 18.27 23.5 12 18.27.5 12 .5zm1.5 17.5h-3v-6h3v6zm0-8h-3V7h3v3z"/></svg>
+              <span><a id="linkedin" class="text-gray-200 hover:text-brand-yellow" href="https://www.linkedin.com/in/abdennasser-benlamlih/" target="_blank" rel="noopener">LinkedIn</a> · <a id="github" class="text-gray-200 hover:text-brand-yellow" href="https://github.com/AbdennasserBenlamlih" target="_blank" rel="noopener">GitHub</a></span>
+            </li>
+          </ul>
+
+          <hr class="my-5 border-gray-800" />
+
+          <h3 class="text-brand-yellow font-semibold mb-3" data-i18n="skills_heading">Skills</h3>
+          <div class="space-y-3">
+            <div class="flex items-center justify-between bg-black/50 rounded-xl p-3 border border-brand-yellow/10">
+              <div>
+                <div class="text-sm text-gray-300" data-i18n="skill_dev">Languages</div>
+                <div class="text-sm font-medium text-white">Python · JavaScript · PHP</div>
+              </div>
+              <div class="text-brand-yellow font-bold text-sm">★ ★ ★</div>
+            </div>
+            <div class="flex items-center justify-between bg-black/50 rounded-xl p-3 border border-brand-yellow/10">
+              <div>
+                <div class="text-sm text-gray-300" data-i18n="skill_front">Frontend</div>
+                <div class="text-sm font-medium text-white">React · Tailwind · HTML/CSS</div>
+              </div>
+              <div class="text-brand-yellow font-bold text-sm">★ ★</div>
+            </div>
+            <div class="flex items-center justify-between bg-black/50 rounded-xl p-3 border border-brand-yellow/10">
+              <div>
+                <div class="text-sm text-gray-300" data-i18n="skill_back">Backend</div>
+                <div class="text-sm font-medium text-white">Django · Laravel · FastAPI · REST</div>
+              </div>
+              <div class="text-brand-yellow font-bold text-sm">★ ★ ★</div>
+            </div>
+          </div>
+
+          <hr class="my-5 border-gray-800" />
+
+          <h3 class="text-brand-yellow font-semibold mb-2" data-i18n="langs_heading">Languages</h3>
+          <ul class="text-sm text-gray-300 space-y-1">
+            <li data-i18n="lang_ar">Arabic — Native</li>
+            <li data-i18n="lang_fr">French — Intermediate</li>
+            <li data-i18n="lang_en">English — Intermediate</li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- RIGHT column -->
+      <section class="lg:col-span-2 space-y-6">
+        <div class="bg-gradient-to-b from-[#0f0f0f] to-[#0b0b0b] rounded-2xl p-6 border border-brand-yellow/20 shadow-lg">
+          <div class="flex items-start justify-between gap-6">
+            <div>
+              <h2 class="text-xl font-bold text-white" data-i18n="about_heading">About</h2>
+              <p id="about" class="mt-2 text-gray-300 leading-relaxed">
+                Full Stack developer focused on Python with a strong background in Electromechanics. Experienced building management systems, APIs and interactive UIs for industrial & educational contexts.
+              </p>
+            </div>
+
+            <div class="hidden md:flex items-center gap-3">
+              <a class="no-print inline-flex items-center gap-2 px-4 py-2 bg-brand-yellow text-black font-semibold rounded-lg shadow" href="CV_Abdennasser_Benlamlih_ReDesign.pdf" target="_blank" rel="noopener" data-i18n="download_btn">Download PDF</a>
+              <a class="inline-flex items-center gap-2 px-4 py-2 border border-brand-yellow text-brand-yellow rounded-lg hover:bg-brand-yellow/10" href="mailto:abdnassereabdnassere@gmail.com" data-i18n="contact_btn">Contact</a>
+            </div>
+          </div>
+
+          <!-- Experience -->
+          <div class="mt-6 space-y-4">
+            <h3 class="text-brand-yellow font-semibold" data-i18n="experiences_heading">Experience</h3>
+
+            <article class="p-4 bg-black/50 rounded-xl border border-brand-yellow/10">
+              <div class="flex justify-between items-start gap-4">
+                <div>
+                  <h4 class="text-white font-semibold" data-i18n="exp1_company">TRACTRA — Full Stack Developer</h4>
+                  <p class="text-sm text-gray-300">2025 — Present</p>
+                </div>
+                <div class="text-sm text-gray-300">MVC · POO · Maintenance systems</div>
+              </div>
+              <ul class="mt-3 text-gray-300 list-disc list-inside space-y-1 text-sm">
+                <li data-i18n="exp1_item1">Built a maintenance & equipment management system for carrières.</li>
+                <li data-i18n="exp1_item2">Designed back-office and robust APIs.</li>
+                <li data-i18n="exp1_item3">Tractra Website Development | Responsive Web Design & User Experience (tractra.ma)</li>
+              </ul>
+            </article>
+
+            <article class="p-4 bg-black/50 rounded-xl border border-brand-yellow/10">
+              <div class="flex justify-between items-start gap-4">
+                <div>
+                  <h4 class="text-white font-semibold" data-i18n="exp2_company">CFP Jorf Lasfar — Web Developer</h4>
+                  <p class="text-sm text-gray-300">2024 — 2025</p>
+                </div>
+                <div class="text-sm text-gray-300">Institutional site · EdTech</div>
+              </div>
+              <ul class="mt-3 text-gray-300 list-disc list-inside space-y-1 text-sm">
+                <li data-i18n="exp2_item1">Developed an institutional website with custom back-office for courses & messaging.</li>
+                <li data-i18n="exp2_item2">Presented the project to admins and deployed to production.</li>
+              </ul>
+            </article>
+
+            <article class="p-4 bg-black/50 rounded-xl border border-brand-yellow/10">
+              <div class="flex justify-between items-start gap-4">
+                <div>
+                  <h4 class="text-white font-semibold" data-i18n="exp3_company">Freelance — Upwork & Fiverr</h4>
+                  <p class="text-sm text-gray-300">2022 — 2023</p>
+                </div>
+                <div class="text-sm text-gray-300">Custom web projects</div>
+              </div>
+              <ul class="mt-3 text-gray-300 list-disc list-inside space-y-1 text-sm">
+                <li data-i18n="exp3_item1">Delivered full-stack solutions to international clients.</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Education + Internship -->
+          <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-black/50 p-4 rounded-xl border border-brand-yellow/10">
+              <h4 class="text-brand-yellow font-semibold" data-i18n="education_heading">Education</h4>
+              <ul class="mt-3 text-gray-300 text-sm space-y-2">
+                <li><strong>2023 – 2025</strong> Specialized Technician — Electrical Engineering (Electromechanics) — OFPPT</li>
+                <li><strong>2022 – 2023</strong> Bac+1 Physics — Chouaib Doukkali University</li>
+                <li><strong>2022</strong> Baccalaureate — Physics — Lycée Ibn Khaldoun</li>
+              </ul>
+            </div>
+
+            <div class="bg-black/50 p-4 rounded-xl border border-brand-yellow/10">
+              <h4 class="text-brand-yellow font-semibold" data-i18n="intern_heading">Internship</h4>
+              <div class="mt-3 text-gray-300 text-sm">
+                <strong>Apr – May 2025 | OCP – El Jadida (Ammonia Zone 255)</strong>
+                <ul class="list-disc list-inside mt-2 space-y-1">
+                  <li data-i18n="intern_item1">Worked on automated equipment.</li>
+                  <li data-i18n="intern_item2">Process study and safety analysis.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools / DB -->
+          <div class="mt-6">
+            <h3 class="text-brand-yellow font-semibold" data-i18n="tools_heading">Tools & Databases</h3>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <span class="px-3 py-1 bg-black/50 border border-brand-yellow/10 rounded-full text-sm">PostgreSQL</span>
+              <span class="px-3 py-1 bg-black/50 border border-brand-yellow/10 rounded-full text-sm">MySQL</span>
+              <span class="px-3 py-1 bg-black/50 border border-brand-yellow/10 rounded-full text-sm">MongoDB</span>
+              <span class="px-3 py-1 bg-black/50 border border-brand-yellow/10 rounded-full text-sm">Git</span>
+              <span class="px-3 py-1 bg-black/50 border border-brand-yellow/10 rounded-full text-sm">Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- <p class="text-sm text-gray-400"></p> -->
+      </section>
+    </div>
+  </main>
+
+  <script>
+    // Translations object (English default + French)
+    const translations = {
+      en: {
+        // header
+        contact_heading: "Contact",
+        skills_heading: "Skills",
+        skill_dev: "Languages",
+        skill_front: "Frontend",
+        skill_back: "Backend",
+        langs_heading: "Languages",
+        lang_ar: "Arabic — Native",
+        lang_fr: "French — Intermediate",
+        lang_en: "English — Intermediate",
+
+        about_heading: "About",
+        download_btn: "Download PDF",
+        contact_btn: "Contact",
+        experiences_heading: "Experience",
+        exp1_company: "TRACTRA — Full Stack Developer",
+        exp1_item1: "Built a maintenance & equipment management system for carrières.",
+        exp1_item2: "Designed back-office and robust APIs.",
+        exp2_company: "CFP Jorf Lasfar — Web Developer",
+        exp2_item1: "Developed an institutional website with custom back-office for courses & messaging.",
+        exp2_item2: "Presented the project to admins and deployed to production.",
+        exp3_company: "Freelance — Upwork & Fiverr",
+        exp3_item1: "Delivered full-stack solutions to international clients.",
+
+        education_heading: "Education",
+        intern_heading: "Internship",
+        intern_item1: "Worked on automated equipment.",
+        intern_item2: "Process study and safety analysis.",
+
+        tools_heading: "Tools & Databases",
+
+        // static content
+        name: "Abdennasser Benlamlih",
+        title: "Full Stack Developer · Python · Laravel",
+        city: "El Jadida, Morocco",
+        phone: "+212 702 911 615",
+        email: "abdnassereabdnassere@gmail.com"
+      },
+      fr: {
+        contact_heading: "Contact",
+        skills_heading: "Compétences",
+        skill_dev: "Langages",
+        skill_front: "Frontend",
+        skill_back: "Backend",
+        langs_heading: "Langues",
+        lang_ar: "Arabe — Langue maternelle",
+        lang_fr: "Français — Intermédiaire",
+        lang_en: "Anglais — Intermédiaire",
+
+        about_heading: "À propos",
+        download_btn: "Télécharger le PDF",
+        contact_btn: "Contacter",
+        experiences_heading: "Expériences",
+        exp1_company: "TRACTRA — Développeur Full Stack",
+        exp1_item1: "Développement d’un système de maintenance et gestion d’engins pour carrières.",
+        exp1_item2: "Conception du back-office et d’APIs robustes.",
+        exp2_company: "CFP Jorf Lasfar — Développeur Web",
+        exp2_item1: "Création d’un site institutionnel avec back-office pour cours et messagerie.",
+        exp2_item2: "Présentation du projet à l’administration et mise en ligne.",
+        exp3_company: "Freelance — Upwork & Fiverr",
+        exp3_item1: "Fourniture de solutions full-stack pour des clients internationaux.",
+
+        education_heading: "Formation",
+        intern_heading: "Stage",
+        intern_item1: "Intervention sur équipements automatisés.",
+        intern_item2: "Étude des processus et analyse de sécurité.",
+
+        tools_heading: "Outils & Bases de données",
+
+        // static content
+        name: "Abdennasser Benlamlih",
+        title: "Développeur Full Stack · Python · Laravel",
+        city: "El Jadida, Maroc",
+        phone: "+212 702 911 615",
+        email: "abdnassereabdnassere@gmail.com"
+      }
+    };
+
+    // current language (default english)
+    let currentLang = 'en';
+
+    // helper to set text for elements with data-i18n
+    function applyTranslations(lang) {
+      const dict = translations[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) el.textContent = dict[key];
+      });
+
+      // other fields by id
+      if (dict.name) document.getElementById('name').textContent = dict.name;
+      if (dict.title) document.getElementById('title').textContent = dict.title;
+      if (dict.city) document.getElementById('city').textContent = dict.city;
+      if (dict.phone) document.getElementById('phone').textContent = dict.phone;
+      if (dict.email) document.getElementById('email').textContent = dict.email;
+
+      // about paragraph (example static translations)
+      const aboutEl = document.getElementById('about');
+      if (lang === 'en') {
+        aboutEl.textContent = "Full Stack developer focused on Python with a strong background in Electromechanics. Experienced building management systems, APIs and interactive UIs for industrial & educational contexts.";
+        document.getElementById('langBtn').textContent = '🇬🇧 English';
+      } else {
+        aboutEl.textContent = "Développeur Full Stack spécialisé en Python, avec une solide formation en Électromécanique. Expérience dans la création de systèmes de gestion, APIs et interfaces pour des environnements industriels et éducatifs.";
+        document.getElementById('langBtn').textContent = '🇫🇷 Français';
+      }
+
+      // update download button label
+      document.querySelectorAll('[data-i18n="download_btn"]').forEach(el => {
+        el.textContent = dict.download_btn;
+      });
+      // update contact button
+      document.querySelectorAll('[data-i18n="contact_btn"]').forEach(el => {
+        el.textContent = dict.contact_btn;
+      });
+
+      // set html lang
+      document.documentElement.lang = (lang === 'en') ? 'en' : 'fr';
+    }
+
+    // initial apply
+    applyTranslations(currentLang);
+
+    // toggle language on button click
+    document.getElementById('langBtn').addEventListener('click', () => {
+      currentLang = (currentLang === 'en') ? 'fr' : 'en';
+      applyTranslations(currentLang);
+    });
+  </script>
+</body>
+</html>
